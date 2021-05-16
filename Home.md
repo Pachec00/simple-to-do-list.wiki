@@ -1,1 +1,2 @@
-Welcome to the simple-to-do-list wiki!
+This is a simple to do list with node js 
+
